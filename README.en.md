@@ -19,7 +19,6 @@ What I care about most is what a system does when something fails: it shouldn't 
 | **[Faro](https://faroia.lat)** | Meta and TikTok campaigns, plus AI sales on WhatsApp. | Agents with tools, a hexagonal architecture verified by tests, and server-side conversions. |
 | **Talón** · in testing | Paraguayan taxes from your phone: receipts, VAT and due dates. | Every action carries an approval tied to what the person saw. If a submission is in doubt, it isn't repeated on its own: it gets verified first. |
 | **[CompraSeguro](https://compraseguro.lat)** | Landing pages and stores with cash on delivery. | AI-generated pages, its own catalog and checkout, and purchases measured from the server. |
-| **[Brainstorm](https://brainstorm.pics)** | Tools for people who make ads. | Video and image processing. |
 
 ## Where I worked
 
@@ -34,10 +33,3 @@ What I care about most is what a system does when something fails: it shouldn't 
 **Cloud:** AWS (Lambda, Step Functions, SQS, SNS), Docker, GitHub Actions<br>
 **AI:** agents with tools, prompt caching, MCP servers, real-time voice<br>
 **Frontend:** React, Next.js, React Native
-
-## Code you can read
-
-Almost everything I build lives in private repositories. This one is open:
-
-- [smartexpense-api](https://github.com/angelguillen10/smartexpense-api): expense tracking with NestJS and hexagonal architecture.
-- [smartexpense-web](https://github.com/angelguillen10/smartexpense-web): its interface, built with Next.js.
