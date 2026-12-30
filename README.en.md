@@ -1,6 +1,7 @@
-# Angel Guillen
-
-**Senior Software Engineer · Backend & AI**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-en-dark.svg">
+  <img src="assets/banner-en-light.svg" width="100%" alt="Angel Guillen, Senior Software Engineer. Backend and AI. The name is a pipe: a stretch breaks and the capsules keep arriving through a detour.">
+</picture>
 
 [Leer en español](README.md)
 
